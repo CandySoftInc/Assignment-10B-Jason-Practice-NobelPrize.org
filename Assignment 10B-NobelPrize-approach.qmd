@@ -1,0 +1,27 @@
+---
+title: "Assignment 10B More JSON practice for NobelPrize.org"
+author: "Ziaul Hoque"
+format: html
+editor: visual
+---
+
+## Introduction
+
+The Nobel Prize recognizes individuals and organizations for significant contributions to science, literature, peace, and economics. Since 1901, these awards have provided historical information about achievements across different fields.
+
+For this assignment, I will use the Nobel Prize organization's public API to retrieve JSON data and investigate four questions about prize categories, historical trends, gender representation, and geographic patterns.
+
+My analysis will use R to retrieve, clean, transform, and visualize the data.
+
+## Approach
+
+I plan to retrieve Nobel Prize data using the organization's publicly available API. I will use `httr` to send API requests, `jsonlite` to parse the JSON responses, and `dplyr`, `tidyr`, and `purrr` to organize the nested information into tidy data frames. I will also use `ggplot2` to create visualizations.
+
+The analysis will address four questions:
+
+1.  Which Nobel Prize categories have awarded the most prizes?
+2.  How has the number of Nobel Prizes awarded changed over time?
+3.  What is the gender distribution of Nobel laureates across different prize categories?
+4.  Which countries have produced the most Nobel laureates, and how do their birth countries compare with their institutional affiliations at the time of receiving the award?
+
+The fourth question will involve joining and comparing data from different nested fields. I will also account for missing values and multiple affiliations when preparing the data.
